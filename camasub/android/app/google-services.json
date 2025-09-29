@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "504222610003",
+    "project_id": "pos-ventas-react-3326a",
+    "storage_bucket": "pos-ventas-react-3326a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:504222610003:android:a9a431d80a38b04b4d8ca6",
+        "android_client_info": {
+          "package_name": "com.camasub.wallet.v2"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "504222610003-nim44nnu3i8esdti7loqajo697upnqmn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA2NJDljf4xM3dWwTNl8XLCwT-BZ4yZKrw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "504222610003-nim44nnu3i8esdti7loqajo697upnqmn.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
